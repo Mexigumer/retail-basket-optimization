@@ -1,6 +1,9 @@
 # Retail Basket Optimization
 ### A Transaction-Level Analysis of Product Performance, Purchasing Patterns, and Product Associations
 
+[![Tableau Public](https://img.shields.io/badge/Tableau-Interactive_Dashboard-4E79A7?logo=tableau&logoColor=white)](https://public.tableau.com/views/MarketBasketAnalysis_17948851919500/Dashboard2)
+[![SQL](https://img.shields.io/badge/SQL-Google_BigQuery-4285F4?logo=googlebigquery&logoColor=white)](sql/)
+
 ## Project Overview
 
 This project explores historical retail transaction data to identify purchasing patterns, evaluate product performance, and quantify statistical associations between frequently co-purchased products.
