@@ -175,6 +175,10 @@ The limited observation period prevents definitive conclusions about recurring a
 
 ## Tableau Visualizations
 
+Explore the interactive Tableau workbook to examine product performance, purchasing patterns, and statistical associations.
+
+**[View Interactive Tableau Dashboard](https://public.tableau.com/views/MarketBasketAnalysis_17948851919500/Dashboard2)**
+
 The following Tableau dashboards communicate the key analytical findings across product performance, basket characteristics, statistical associations, and monthly purchasing patterns.
 
 ### 1. Product Performance
