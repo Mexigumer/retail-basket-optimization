@@ -169,20 +169,59 @@ November 2011 recorded the highest monthly purchasing activity across all three 
 
 The limited observation period prevents definitive conclusions about recurring annual seasonality.
 
+
 ## Tableau Visualizations
 
-The following visualizations were developed to communicate the analytical results:
+The following Tableau dashboards communicate the key analytical findings across product performance, basket characteristics, statistical associations, and monthly purchasing patterns.
 
-- Basket Size Distribution
-- Basket Segmentation
-- Top Products by Revenue
-- Top Products by Units Sold
-- Most Frequently Purchased Product Pairs
-- Strongest Product Associations by Lift
-- Frequency vs. Association Strength
-- Monthly Purchasing Patterns
+### 1. Product Performance
 
-Interactive dashboard links and visualization screenshots will be added here.
+![Product Performance Dashboard](visualizations/product_performance.png)
+
+**Key Insights:**
+
+- Regency Cakestand 3 Tier generated the highest revenue at £174,484.74.
+- Paper Craft, Little Birdie recorded the highest unit sales at 80,995 units.
+- Product rankings differ depending on whether performance is measured by revenue or quantity sold.
+- Exceptional bulk purchases can substantially influence individual product rankings.
+
+---
+
+### 2. Basket Characteristics and Statistical Associations
+
+![Basket Characteristics and Statistical Associations](visualizations/basket_associations.png)
+
+**Key Insights:**
+
+- 88.38% of invoices contained more than 30 units.
+- Basket size distribution exhibits a right-skewed pattern.
+- The most frequently co-purchased product pair appeared in 825 invoices.
+- The strongest qualifying product association achieved a lift of 96.67.
+- High co-purchase frequency does not necessarily correspond to high association strength.
+
+**Analytical Methodology:**
+
+Association-strength analysis applied minimum thresholds of 50 co-purchase invoices, 0.5% support, 20% confidence in both directions, and a lift of 2.0.
+
+No upper basket-size restriction was imposed.
+
+---
+
+### 3. Monthly Purchasing Patterns
+
+![Monthly Purchasing Patterns](visualizations/monthly_purchasing_patterns.png)
+
+**Key Insights:**
+
+- Purchasing activity increased substantially between August and November 2011.
+- November 2011 recorded the highest monthly revenue, units sold, and invoice frequency.
+- Peak monthly revenue reached approximately £1.46 million.
+- Peak monthly unit sales reached 750,057 units across 2,751 invoices.
+
+**Note:** December 2011 contains only nine days of transaction data. The limited observation period also prevents definitive conclusions about recurring annual seasonality.
+
+---
+
 
 ## Business Recommendations
 
